@@ -1,0 +1,894 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KADILA TRADING PLC provides custom Light Box signs, LED neon signage, acrylic, MDF and aluminum cutting, and advertising signage in Addis Ababa, Ethiopia.">
+  <meta name="keywords" content="KADILA TRADING PLC, signage Ethiopia, Light Box Addis Ababa, LED neon signs, acrylic cutting, MDF cutting, advertising signs">
+  <meta name="author" content="KADILA TRADING PLC">
+  <title>KADILA TRADING PLC | Signage & Advertising Solutions</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #071629;
+      --navy-light: #102944;
+      --blue: #0878df;
+      --cyan: #00c8e8;
+      --white: #ffffff;
+      --light: #f3f7fb;
+      --muted: #64748b;
+      --dark: #102033;
+      --radius: 18px;
+      --shadow: 0 12px 35px rgba(7, 22, 41, .10);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Inter", "Noto Sans Ethiopic", sans-serif;
+      color: var(--dark);
+      line-height: 1.65;
+      background: #fff;
+    }
+
+    body.amharic {
+      font-family: "Noto Sans Ethiopic", sans-serif;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { display: block; width: 100%; }
+    .container { width: min(1160px, 90%); margin: auto; }
+
+    .topbar {
+      background: #04101e;
+      color: #d7e7f7;
+      padding: 9px 0;
+      font-size: 12px;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 22, 41, .97);
+      backdrop-filter: blur(12px);
+      color: white;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .nav {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: .4px;
+    }
+
+    .brand-mark {
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      color: white;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .brand small {
+      display: block;
+      color: #9db5ca;
+      font-size: 9px;
+      letter-spacing: 2px;
+      font-weight: 600;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    nav a { color: #d9e6f2; }
+    nav a:hover { color: var(--cyan); }
+
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .language-btn, .menu-btn {
+      border: 1px solid rgba(255,255,255,.25);
+      background: transparent;
+      color: white;
+      padding: 9px 13px;
+      border-radius: 9px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .menu-btn { display: none; }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 9px;
+      background: linear-gradient(120deg, var(--blue), var(--cyan));
+      color: white;
+      font-weight: 700;
+      font-size: 14px;
+      border: 0;
+      cursor: pointer;
+      transition: .2s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,.55);
+    }
+
+    .hero {
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(4,16,30,.96), rgba(4,16,30,.76) 52%, rgba(4,16,30,.3)),
+        url("https://s.alicdn.com/@sc04/kf/H010358a0186946f49c79a619cd59aaf9F/Custom-RGB-Letter-Advertising-Signs-LED-Channel-Letter-3D-Frontlit-Acrylic-LED-Illuminated-Sign-Board-LED-Sign.jpg") center/cover;
+    }
+
+    .hero-content { max-width: 720px; padding: 100px 0; }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--cyan);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 66px);
+      line-height: 1.12;
+      letter-spacing: -2px;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      color: #d1dfec;
+      max-width: 610px;
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
+
+    .hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    section { padding: 88px 0; }
+
+    .section-heading {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 45px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(29px, 4vw, 42px);
+      line-height: 1.2;
+      margin-bottom: 13px;
+    }
+
+    .section-heading p { color: var(--muted); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .about-image {
+      height: 430px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .about-image img { height: 100%; object-fit: cover; }
+
+    .about-copy h2 {
+      color: var(--navy);
+      font-size: 37px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .about-copy p { color: var(--muted); margin-bottom: 16px; }
+
+    .check-list { list-style: none; margin: 22px 0; }
+
+    .check-list li {
+      margin: 11px 0;
+      font-weight: 600;
+      color: #243b53;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--blue);
+      font-weight: 900;
+      margin-right: 10px;
+    }
+
+    .services { background: var(--light); }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: .25s ease;
+    }
+
+    .service-card:hover { transform: translateY(-6px); }
+
+    .service-card img {
+      height: 230px;
+      object-fit: cover;
+      background: #dce6ef;
+    }
+
+    .service-body { padding: 24px; }
+
+    .service-body h3 {
+      color: var(--navy);
+      font-size: 19px;
+      margin-bottom: 9px;
+    }
+
+    .service-body p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .service-link {
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .feature-band {
+      background: linear-gradient(120deg, #071629, #10375b);
+      color: white;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+      text-align: center;
+    }
+
+    .feature-item { padding: 20px 10px; }
+
+    .feature-icon {
+      width: 55px;
+      height: 55px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 15px;
+      border-radius: 15px;
+      background: rgba(0,200,232,.13);
+      color: var(--cyan);
+      font-size: 25px;
+    }
+
+    .feature-item h3 { font-size: 16px; margin-bottom: 7px; }
+    .feature-item p { color: #b8cadd; font-size: 13px; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      height: 270px;
+      border-radius: 15px;
+      background: #dce6ef;
+    }
+
+    .gallery-item img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform .4s ease;
+    }
+
+    .gallery-item:hover img { transform: scale(1.06); }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 35px 18px 16px;
+      color: white;
+      font-weight: 700;
+      background: linear-gradient(transparent, rgba(0,0,0,.82));
+    }
+
+    .activities { background: var(--light); }
+
+    .activity-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .activity {
+      background: white;
+      border-radius: 12px;
+      padding: 17px;
+      font-weight: 600;
+      color: #29425a;
+      box-shadow: 0 5px 18px rgba(7,22,41,.05);
+    }
+
+    .contact {
+      background: var(--navy);
+      color: white;
+    }
+
+    .contact .section-heading h2 { color: white; }
+    .contact .section-heading p { color: #b9cadd; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 45px;
+    }
+
+    .contact-info h3 { font-size: 24px; margin-bottom: 15px; }
+
+    .contact-info > p { color: #b9cadd; margin-bottom: 25px; }
+
+    .contact-detail {
+      padding: 15px 0;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+
+    .contact-detail strong {
+      display: block;
+      color: var(--cyan);
+      font-size: 12px;
+      margin-bottom: 5px;
+    }
+
+    .contact-detail span, .contact-detail a { color: #e0eaf3; }
+
+    .contact-form {
+      background: white;
+      color: var(--dark);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+
+    .contact-form h3 { margin-bottom: 20px; font-size: 22px; }
+
+    .form-group { margin-bottom: 15px; }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .form-group input, .form-group textarea, .form-group select {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #d8e1eb;
+      border-radius: 8px;
+      font: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .form-group input:focus, .form-group textarea:focus {
+      border-color: var(--blue);
+    }
+
+    .form-group textarea { min-height: 110px; resize: vertical; }
+
+    .contact-form .btn { width: 100%; }
+
+    footer {
+      background: #040f1d;
+      color: #aebfd0;
+      padding: 28px 0;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 200;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #20c76a;
+      color: white;
+      font-size: 27px;
+      box-shadow: 0 8px 25px rgba(0,0,0,.25);
+    }
+
+    .am { display: none; }
+    body.amharic .en { display: none; }
+    body.amharic .am { display: inline; }
+
+    @media (max-width: 900px) {
+      nav {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        right: 0;
+        background: var(--navy);
+        padding: 25px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav.open { display: flex; }
+      .menu-btn { display: block; }
+      .nav-actions .btn { display: none; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .service-grid { grid-template-columns: repeat(2, 1fr); }
+      .feature-grid { grid-template-columns: repeat(2, 1fr); }
+      .activity-list { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 600px) {
+      .topbar-inner { justify-content: center; text-align: center; }
+      .brand { font-size: 15px; }
+      .brand-mark { width: 38px; height: 38px; }
+      .hero { min-height: 580px; }
+      .hero-content { padding: 75px 0; }
+      .hero p { font-size: 15px; }
+      section { padding: 65px 0; }
+      .service-grid, .gallery-grid, .activity-list { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .about-image { height: 300px; }
+      .gallery-item { height: 240px; }
+      .contact-form { padding: 22px; }
+      .footer-inner { text-align: center; justify-content: center; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>📍 Akaki Kality, Addis Ababa, Ethiopia</span>
+      <span>☎ +251 911 528 943 &nbsp; | &nbsp; ✉ kadilaplc@gmail.com</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">
+        <span class="brand-mark">K</span>
+        <span>
+          KADILA TRADING PLC
+          <small>SIGNAGE & ADVERTISING SOLUTIONS</small>
+        </span>
+      </a>
+
+      <nav id="mainNav">
+        <a href="#home"><span class="en">Home</span><span class="am">መነሻ</span></a>
+        <a href="#about"><span class="en">About</span><span class="am">ስለ እኛ</span></a>
+        <a href="#services"><span class="en">Services</span><span class="am">አገልግሎቶች</span></a>
+        <a href="#gallery"><span class="en">Products</span><span class="am">ምርቶች</span></a>
+        <a href="#contact"><span class="en">Contact</span><span class="am">ያግኙን</span></a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="language-btn" onclick="toggleLanguage()">አማ / EN</button>
+        <a class="btn" href="#contact"><span class="en">Get a Quote</span><span class="am">ዋጋ ይጠይቁ</span></a>
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">
+            <span class="en">Creative Signage. Professional Results.</span>
+            <span class="am">ዘመናዊ የማስታወቂያ ምልክቶች</span>
+          </span>
+
+          <h1>
+            <span class="en">Illuminate Your Brand. Make Your Business Visible.</span>
+            <span class="am">የንግድ ስምዎን ጎልቶ እንዲታይ እናደርጋለን።</span>
+          </h1>
+
+          <p>
+            <span class="en">KADILA TRADING PLC delivers custom signage and precision cutting solutions to help businesses stand out. From illuminated Light Boxes to LED neon signs and custom-cut materials, we help bring your ideas to life.</span>
+            <span class="am">KADILA TRADING PLC ለድርጅቶች የሚያምሩ እና ዘመናዊ የማስታወቂያ ምልክቶችን፣ የLED መብራት ምልክቶችን እና የተለያዩ የመቁረጥ አገልግሎቶችን ያቀርባል።</span>
+          </p>
+
+          <div class="hero-buttons">
+            <a class="btn" href="#services"><span class="en">Explore Our Services →</span><span class="am">አገልግሎቶቻችንን ይመልከቱ →</span></a>
+            <a class="btn btn-outline" href="#contact"><span class="en">Contact Us</span><span class="am">ያግኙን</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img
+            src="https://static.wixstatic.com/media/886711_747f2deb12af4b0783d2bbda0ce435e6~mv2.jpg/v1/fill/w_900%2Ch_900%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/CNC%20Laser%20Cutting%20Services%20Companies%20Dubai%20Sharjah%20Ajman%20UAE%20Acrylic%20cutting%20UAE.jpg"
+            alt="CNC laser machine cutting an acrylic sheet"
+            loading="lazy">
+        </div>
+
+        <div class="about-copy">
+          <span class="eyebrow">WHO WE ARE</span>
+          <h2>
+            <span class="en">Making Your Brand Impossible to Miss</span>
+            <span class="am">የንግድ ስምዎን በግልጽ እንዲታይ እናደርጋለን</span>
+          </h2>
+
+          <p>
+            <span class="en">KADILA TRADING PLC is an Ethiopian company based in Akaki Kality, Addis Ababa. We focus on signage, advertising displays and custom material cutting solutions for businesses, institutions and individuals.</span>
+            <span class="am">KADILA TRADING PLC በአዲስ አበባ አቃቂ ቃሊቲ የሚገኝ የኢትዮጵያ ድርጅት ሲሆን የማስታወቂያ ምልክቶችን፣ የብርሃን ማሳያዎችን እና የቁሳቁስ መቁረጥ አገልግሎቶችን ያቀርባል።</span>
+          </p>
+
+          <p>
+            <span class="en">Our goal is to combine creative design, suitable materials and careful workmanship to create signage that communicates your brand clearly.</span>
+            <span class="am">ዓላማችን የደንበኞቻችንን ሀሳብ በፈጠራ ዲዛይን፣ ተስማሚ ቁሳቁስ እና ጥራት ባለው ሥራ ወደ ተግባር ማምጣት ነው።</span>
+          </p>
+
+          <ul class="check-list">
+            <li><span class="en">Custom signage solutions</span><span class="am">በደንበኛ ፍላጎት የሚዘጋጁ ምልክቶች</span></li>
+            <li><span class="en">Modern illuminated displays</span><span class="am">ዘመናዊ የብርሃን ማሳያዎች</span></li>
+            <li><span class="en">Precision cutting services</span><span class="am">ትክክለኛ የመቁረጥ አገልግሎት</span></li>
+            <li><span class="en">Customer-focused service</span><span class="am">ለደንበኛ ቅድሚያ የሚሰጥ አገልግሎት</span></li>
+          </ul>
+
+          <a class="btn" href="#contact"><span class="en">Talk to Our Team</span><span class="am">ከቡድናችን ጋር ይነጋገሩ</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">WHAT WE DO</span>
+          <h2><span class="en">Our Services</span><span class="am">የምንሰጣቸው አገልግሎቶች</span></h2>
+          <p>
+            <span class="en">Practical, attractive and customized solutions for your business identity and advertising needs.</span>
+            <span class="am">ለንግድ መለያዎ እና ለማስታወቂያ ፍላጎትዎ የተዘጋጁ ዘመናዊ መፍትሄዎች።</span>
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <img src="https://s.alicdn.com/@sc04/kf/H7e0e8064a0424a42ae4b5de89e0f0bd76/Red-and-Bule-Acrylic-Combined-Surface-Light-and-Backlight-Electronic-Signboard-3D-Letter-Logo-Business-Sign-for-Outdoor-Signage.png" alt="Illuminated acrylic business signage" loading="lazy">
+            <div class="service-body">
+              <h3>Light Box Signs</h3>
+              <p>Illuminated advertising displays for shops, offices, restaurants, buildings and business entrances.</p>
+              <a class="service-link" href="#contact">Request a Quote →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0l-mb3jh92ivrsb23" alt="Colorful custom LED neon sign" loading="lazy">
+            <div class="service-body">
+              <h3>Neo Light / LED Neon</h3>
+              <p>Eye-catching LED neon lettering, logos and decorative signs for commercial and indoor spaces.</p>
+              <a class="service-link" href="#contact">Request a Quote →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://acrilicor.com.ar/wp-content/uploads/2025/05/industrial-co2-laser-cutting-machine-working-with-2025-03-08-19-00-50-utc-scaled.jpg" alt="Laser cutting a clear acrylic sheet" loading="lazy">
+            <div class="service-body">
+              <h3>Acrylic / Mica Cutting</h3>
+              <p>Custom acrylic and mica cutting for signage, lettering, display panels and creative designs.</p>
+              <a class="service-link" href="#contact">Request a Quote →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://static.wixstatic.com/media/886711_781b0f239c85448aad8267b429b71fb7~mv2.jpg/v1/fill/w_900%2Ch_900%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/CNC%20Laser%20Cutting%20Services%20Companies%20Dubai%20Sharjah%20Ajman%20UAE%20MDF%20wood%20cutting%20engraving_jp.jpg" alt="CNC laser cutting a decorative MDF panel" loading="lazy">
+            <div class="service-body">
+              <h3>MDF Cutting</h3>
+              <p>Custom MDF cutting and decorative panel preparation for display, interior and signage applications.</p>
+              <a class="service-link" href="#contact">Request a Quote →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://static.wixstatic.com/media/886711_747f2deb12af4b0783d2bbda0ce435e6~mv2.jpg/v1/fill/w_900%2Ch_900%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/CNC%20Laser%20Cutting%20Services%20Companies%20Dubai%20Sharjah%20Ajman%20UAE%20Acrylic%20cutting%20UAE.jpg" alt="Precision CNC cutting equipment" loading="lazy">
+            <div class="service-body">
+              <h3>Aluminum Cutting</h3>
+              <p>Cutting and preparation of aluminum components for signage, frames and related applications.</p>
+              <a class="service-link" href="#contact">Request a Quote →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://image.made-in-china.com/2f0j00bMiWvyTEhhkz/Custom-3D-Illuminated-Signboard-Fashion-Retail-Store-Backlit-Logo-Letter-Advertising-Signs.webp" alt="Three dimensional illuminated channel letters" loading="lazy">
+            <div class="service-body">
+              <h3>3D Advertising Signs</h3>
+              <p>Three-dimensional lettering and custom business signs designed to give your brand a strong presence.</p>
+              <a class="service-link" href="#contact">Request a Quote →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div class="container feature-grid">
+        <div class="feature-item">
+          <div class="feature-icon">✦</div>
+          <h3>Custom Design</h3>
+          <p>Solutions shaped around your brand and requirements.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">◈</div>
+          <h3>Modern Appearance</h3>
+          <p>Contemporary signage and display concepts.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">⌁</div>
+          <h3>Material Options</h3>
+          <p>Acrylic, MDF, aluminum and illuminated products.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">◎</div>
+          <h3>Customer Support</h3>
+          <p>Speak with our team about your project needs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">PRODUCT INSPIRATION</span>
+          <h2><span class="en">Our Product Range</span><span class="am">የምርት አይነቶቻችን</span></h2>
+          <p>
+            <span class="en">Explore examples of signage styles and cutting applications. Final designs can be customized to your project.</span>
+            <span class="am">የተለያዩ የማስታወቂያ እና የመቁረጥ ምሳሌዎችን ይመልከቱ። የመጨረሻ ዲዛይኖች በፍላጎትዎ መሠረት ሊዘጋጁ ይችላሉ።</span>
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="https://s.alicdn.com/@sc04/kf/H7e0e8064a0424a42ae4b5de89e0f0bd76/Red-and-Bule-Acrylic-Combined-Surface-Light-and-Backlight-Electronic-Signboard-3D-Letter-Logo-Business-Sign-for-Outdoor-Signage.png" alt="Illuminated business sign example" loading="lazy">
+            <div class="gallery-caption">Illuminated Business Signs</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0l-mb3jh92ivrsb23" alt="Custom neon flex sign example" loading="lazy">
+            <div class="gallery-caption">LED Neon Signs</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://image.made-in-china.com/2f0j00bMiWvyTEhhkz/Custom-3D-Illuminated-Signboard-Fashion-Retail-Store-Backlit-Logo-Letter-Advertising-Signs.webp" alt="3D illuminated letters" loading="lazy">
+            <div class="gallery-caption">3D Channel Letters</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://acrilicor.com.ar/wp-content/uploads/2025/05/industrial-co2-laser-cutting-machine-working-with-2025-03-08-19-00-50-utc-scaled.jpg" alt="Acrylic laser cutting process" loading="lazy">
+            <div class="gallery-caption">Acrylic Cutting</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://static.wixstatic.com/media/886711_781b0f239c85448aad8267b429b71fb7~mv2.jpg/v1/fill/w_900%2Ch_900%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/CNC%20Laser%20Cutting%20Services%20Companies%20Dubai%20Sharjah%20Ajman%20UAE%20MDF%20wood%20cutting%20engraving_jp.jpg" alt="Decorative MDF cutting" loading="lazy">
+            <div class="gallery-caption">MDF Cutting</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://static.wixstatic.com/media/886711_747f2deb12af4b0783d2bbda0ce435e6~mv2.jpg/v1/fill/w_900%2Ch_900%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/CNC%20Laser%20Cutting%20Services%20Companies%20Dubai%20Sharjah%20Ajman%20UAE%20Acrylic%20cutting%20UAE.jpg" alt="CNC precision cutting machine" loading="lazy">
+            <div class="gallery-caption">Precision CNC Work</div>
+          </div>
+        </div>
+        <p style="text-align:center;color:#718096;font-size:12px;margin-top:18px;">
+          Product photographs are illustrative examples. Replace these with your own product and workshop photos when available.
+        </p>
+      </div>
+    </section>
+
+    <section class="activities">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">OUR COMPANY</span>
+          <h2>Business Capabilities</h2>
+          <p>Our company profile includes a broader range of registered business objectives. Contact us to confirm availability for a specific requirement.</p>
+        </div>
+
+        <div class="activity-list">
+          <div class="activity">Advertising and signage solutions</div>
+          <div class="activity">Construction materials supply</div>
+          <div class="activity">Construction and finishing activities</div>
+          <div class="activity">Metal and related materials</div>
+          <div class="activity">Import and export activities</div>
+          <div class="activity">Technology and digital services</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">LET'S WORK TOGETHER</span>
+          <h2><span class="en">Tell Us About Your Project</span><span class="am">ስለ ፕሮጀክትዎ ያነጋግሩን</span></h2>
+          <p><span class="en">Contact our team for product details, custom designs and quotations.</span><span class="am">ስለ ምርቶች፣ ዲዛይን እና የዋጋ ጥያቄ ከቡድናችን ጋር ይገናኙ።</span></p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>KADILA TRADING PLC</h3>
+            <p>We are ready to discuss your signage, advertising and cutting requirements.</p>
+
+            <div class="contact-detail">
+              <strong>PHONE</strong>
+              <a href="tel:+251911528943">+251 911 528 943</a><br>
+              <a href="tel:+251937752727">+251 937 752 727</a><br>
+              <a href="tel:+251934125801">+251 934 125 801</a>
+            </div>
+
+            <div class="contact-detail">
+              <strong>EMAIL</strong>
+              <a href="mailto:kadilaplc@gmail.com">kadilaplc@gmail.com</a>
+            </div>
+
+            <div class="contact-detail">
+              <strong>LOCATION</strong>
+              <span>On the road from Bulbula to Koye, Akaki Kality, Addis Ababa, Ethiopia</span>
+            </div>
+
+            <div class="contact-detail">
+              <strong>GENERAL MANAGER</strong>
+              <span>Mr. Bereket Teshale Feleke</span>
+            </div>
+          </div>
+
+          <form class="contact-form" onsubmit="sendWhatsApp(event)">
+            <h3><span class="en">Request a Quote</span><span class="am">የዋጋ ጥያቄ ይላኩ</span></h3>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input id="name" type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input id="phone" type="tel" placeholder="Your phone number" required>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service Required</label>
+              <select id="service" required>
+                <option value="">Select a service</option>
+                <option>Light Box Sign</option>
+                <option>LED Neon Sign</option>
+                <option>Acrylic / Mica Cutting</option>
+                <option>MDF Cutting</option>
+                <option>Aluminum Cutting</option>
+                <option>3D Advertising Sign</option>
+                <option>Other Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message" placeholder="Describe what you need..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Send Inquiry via WhatsApp →</button>
+            <p style="font-size:11px;color:#718096;margin-top:12px;">This form opens WhatsApp with your inquiry. It does not store submissions on this website.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> KADILA TRADING PLC. All rights reserved.</span>
+      <span>Illuminate Your Brand. Make Your Business Visible.</span>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/251911528943" target="_blank" rel="noopener" aria-label="Chat with KADILA on WhatsApp">☏</a>
+
+  <script>
+    function toggleLanguage() {
+      document.body.classList.toggle("amharic");
+      document.documentElement.lang =
+        document.body.classList.contains("amharic") ? "am" : "en";
+    }
+
+    function toggleMenu() {
+      document.getElementById("mainNav").classList.toggle("open");
+    }
+
+    function sendWhatsApp(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const service = document.getElementById("service").value;
+      const message = document.getElementById("message").value.trim();
+
+      const text =
+        "Hello KADILA TRADING PLC,\n\n" +
+        "I would like to request a quotation.\n\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Service: " + service + "\n" +
+        "Project details: " + message;
+
+      const whatsappURL =
+        "https://wa.me/251911528943?text=" + encodeURIComponent(text);
+
+      window.open(whatsappURL, "_blank", "noopener");
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
